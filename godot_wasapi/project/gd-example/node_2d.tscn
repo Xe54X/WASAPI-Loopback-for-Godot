@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://kppucgp134hy"]
+
+[ext_resource type="Script" uid="uid://c8hs2rabu1clo" path="res://test_wasapi.gd" id="1_wtcfe"]
+
+[node name="Node2D" type="Node2D" unique_id=1137575606]
+script = ExtResource("1_wtcfe")
+
+[node name="GDExample" type="GDExample" parent="." unique_id=697268362]
+position = Vector2(1.0219367, 17.420156)
